@@ -224,7 +224,7 @@
     "unityAds": false
   },
   "jar_of_gratitude": {
-    "forceUpdate": true,
+    "forceUpdate": false,
     "updateAppLink": "https://play.google.com/store/apps/details?id=com.esoapps.jar_of_gratitude",
     "showAffiliate": false,
     "showOffers": false,
